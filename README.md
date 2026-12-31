@@ -3,7 +3,6 @@
 ![MATLAB](https://img.shields.io/badge/MATLAB-Control%20System%20Toolbox-0076A8?logo=mathworks&logoColor=white)
 ![Simulink](https://img.shields.io/badge/Simulink-Environment%20Simulation-E16737?logo=mathworks&logoColor=white)
 ![Algorithm](https://img.shields.io/badge/Algorithm-Vaisbord--Milhstein%20(Kleinman)-4B8BBE)
-![Course](https://img.shields.io/badge/Rutgers%20ECE-332%3A515-CC0033)
 
 An engineering implementation of **continuous-time Linear-Quadratic (LQ) optimal Reinforcement Learning** using the **Vaisbord–Milhstein (Kleinman) policy iteration algorithm** to stabilize a 6-degree-of-freedom (6-DoF) triple inverted pendulum—a foundational dynamic model for humanoid robot walking and push recovery.
 
